@@ -1,4 +1,4 @@
 User-agent: *
 Disallow:
 
-Sitemap: https://iamharrdy69.github.io/sitemap.xml
+Sitemap: https://rohitrawat.codes/sitemap.xml
